@@ -14,5 +14,5 @@ class Favorites(context: Context) {
         prefs.edit().putStringSet("ids", ids.toSet()).apply()
     }
 
-    fun isFav(id: String) = ids.contains(id
-)
+    fun isFav(id: String) = ids.contains(id)
+ids.contains(id)
