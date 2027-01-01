@@ -1,0 +1,2 @@
+-keep class com.kktips.app.data.** { *; }
+-keepclassmembers class com.kktips.app.data.** { *; }
