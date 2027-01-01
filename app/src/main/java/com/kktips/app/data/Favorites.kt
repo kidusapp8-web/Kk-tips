@@ -15,4 +15,4 @@ class Favorites(context: Context) {
     }
 
     fun isFav(id: String) = ids.contains(id)
-ids.contains(id)
+}
